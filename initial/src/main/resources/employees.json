@@ -1,0 +1,33 @@
+
+{
+  "employeeList": [
+    {
+      "id": 1,
+      "firstName": "John",
+      "lastName": "Doe",
+      "email": "john.doe@company.com",
+      "title": "Software Engineer"
+    },
+    {
+      "id": 2,
+      "firstName": "Abigail",
+      "lastName": "Amos",
+      "email": "abigail.amos@company.com",
+      "title": "Network Engineer"
+    },
+    {
+      "id": 3,
+      "firstName": "Sarah",
+      "lastName": "Williams",
+      "email": "sarah.williams@company.com",
+      "title": "Cybersecurity Analyst"
+    },
+    {
+      "id": 4,
+      "firstName": "David",
+      "lastName": "Okafor",
+      "email": "david.okafor@company.com",
+      "title": "Cloud Infrastructure Engineer"
+    }
+  ]
+}
